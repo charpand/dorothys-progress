@@ -1,11 +1,10 @@
 <script setup lang="ts"></script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <h1>Dorothy's voortgang</h1>
+  <p>In {{ current_year }} willen we voor {{ current_target }} weesjongeren het schoolgeld betalen.</p>
+  <p>Per <span>student</span> is &euro;500,-/jaar nodig.</p>
+  <p>Dit is de stand tot nu toe:</p>
 </template>
 
 <style scoped></style>
